@@ -1,0 +1,21 @@
+template <class Type>
+void linkedQueueType<Type>::printCommands() const
+{
+    nodeType<Type> *current;
+
+    current = queueFront;
+
+    while (current != nullptr)
+    {
+        if(current->info == 1){
+          cout << "move right " << endl;
+        } else if(current->info == 2){ 
+          cout << "move left " << endl;
+        } else if (current->info == 3){
+          cout << "move forward " << endl;
+        } else if (current->info == 4){
+          cout << "move backward " << endl;
+        }
+    current = current->link;
+}
+}
